@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社會個案工作 - 期末考案例六演練</title>
+    <style>
+        :root {
+            --primary-color: #2b6cb0;
+            --secondary-color: #4a5568;
+            --bg-color: #f7fafc;
+            --card-bg: #ffffff;
+            --text-color: #2d3748;
+            --accent-color: #dd6b20;
+            --success-color: #38a169;
+        }
+        body {
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+            color: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .case-prompt {
+            background-color: #ebf8ff;
+            border-left: 6px solid var(--primary-color);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #1a365d;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+            margin-top: 35px;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid #e2e8f0;
+        }
+        .diagram-box {
+            background-color: #edf2f7;
+            border: 2px dashed #cbd5e0;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin: 15px 0;
+        }
+        .diagram-node {
+            display: inline-block;
+            background: white;
+            border: 2px solid var(--primary-color);
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        .diagram-node.new {
+            border-color: var(--success-color);
+            background-color: #f0fff4;
+            color: #22543d;
+        }
+        .badge {
+            background-color: #e2e8f0;
+            color: #4a5568;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        .badge-important {
+            background-color: #fed7d7;
+            color: #9b2c2c;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .toggle-btn {
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background 0.2s;
+        }
+        .toggle-btn:hover {
+            background-color: #2d3748;
+        }
+        .hidden-content {
+            display: none;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px dashed #e2e8f0;
+        }
+        .nav-link {
+            display: inline-block;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>社會個案工作 - 期末考大題演練</h1>
+        <p>案例六：優勢觀點與生態系統綜合評估</p>
+    </header>
+
+    <!-- 案例情境 -->
+    <div class="card">
+        <div class="case-prompt">
+            <strong>【案例情境】</strong><br>
+            32 歲的張太太是位帶著 9 歲女兒的單親媽媽。孩子學費及家庭生活開支全靠她在民宿擔任清潔工的微薄收入。在新冠肺炎疫情下，她失業了。她試著找一份新工作，但學歷不夠高，當初因為在大四那一年意外懷孕而未能完成學業，又沒有什麼特殊技能。眼看著房租和孩子下個月課後照顧班的費用就要交不出來，她只能成天憂心，心情鬱悶無助。有時甚至想一死了之，但又捨不得孩子，她覺得她快崩潰了。針對上述案例，請說明「優勢觀點（strength perspective）」要旨後，盤點其優勢，提出處遇對策？又此一觀點限制何在？（用生態系統）
+        </div>
+        <textarea id="practice-area" style="width:100%; height:120px; padding:10px; border-radius:6px; border:1px solid #cbd5e0; box-sizing:border-box;" placeholder="可以在這裡先打入你的申論大綱與關鍵字，再展開下方標準答案進行對照演練..."></textarea>
+    </div>
+
+    <!-- 一、個案基本資料 -->
+    <div class="section-title">一、個案基本資料（含家系圖概念）</div>
+    <div class="card">
+        <ul>
+            <li><strong>姓名：</strong>張太太（案主，32歲）</li>
+            <li><strong>婚姻狀況：</strong>單親（孩子父親身分案例未提及，身分未明）</li>
+            <li><strong>子女：</strong>女兒（9歲）</li>
+            <li><strong>學歷：</strong>大學肄業（大四因意外懷孕未完成學業）</li>
+            <li><strong>原工作：</strong>民宿清潔工（因疫情失業）</li>
+        </ul>
+        <div class="diagram-box">
+            <strong>【家系圖結構背誦提示】</strong><br>
+            <div class="diagram-node">張太太 (案主, 32歲, 單親失業)</div> ─── (關係中斷/未明) ─── <div class="diagram-node">女兒的父親 (身份未明)</div><br>
+            │<br>
+            <div class="diagram-node">女兒 (9歲)</div>
+        </div>
+    </div>
+
+    <!-- 二、個案來源與需求問題 -->
+    <div class="section-title">二、個案來源與問題需求內容</div>
+    <div class="card">
+        <button class="toggle-btn" onclick="toggleSection('sec-2')">顯示 / 隱藏 評估細節</button>
+        <div id="sec-2" class="hidden-content">
+            <p><strong>（一）個案來源：</strong>案例未明確說明，依情境推估為<strong>主動求助</strong>（因經濟急迫、情緒瀕臨崩潰而尋求社福資源）。</p>
+            <p><strong>（二）家庭狀況與環境因素：</strong></p>
+            <ul>
+                <li>母女關係緊密，女兒是案主最重要的情感支柱。</li>
+                <li>原以清潔工微薄收入維生，因疫情失業致經濟困境。</li>
+                <li>大四意外懷孕中斷學業、新冠疫情導致失業，皆為重大轉折事件。</li>
+                <li>案主為家中唯一經濟與照顧提供者，責任沉重，且案例未提及其他親屬，顯示家庭外社會支持網絡薄弱。</li>
+            </ul>
+            <p><strong>（三）案主需求與問題排序：</strong></p>
+            <ul>
+                <li><span class="badge badge-important">首要問題</span> <strong>經濟急難</strong>：急需繳納房租與孩子下個月的課後照顧費。</li>
+                <li><span class="badge">次要問題</span> <strong>求職困境與心理情緒壓力</strong>：學歷與專長技能不足、長期憂鬱無助、甚至有消極自殺念頭（二者互為因果）。</li>
+                <li><span class="badge">核心求生動力</span> 案主雖極度無助，但因「捨不得孩子」而支撐下去，這是優勢觀點中最重要的內在動力。</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 三、預估與理論連結 -->
+    <div class="section-title">三、預估（連結使用之社會工作理論方法）</div>
+    <div class="card">
+        <button class="toggle-btn" onclick="toggleSection('sec-3')">顯示 / 隱藏 理論預估 (生態系統 & 4R)</button>
+        <div id="sec-3" class="hidden-content">
+            <h3>1. 生態系統取向 (Ecological Systems Approach)</h3>
+            <ul>
+                <li><strong>個人系統：</strong>因經濟與前途無助產生憂鬱情緒，曾有消極念頭，實務上需優先進行自殺風險評估。</li>
+                <li><strong>家庭系統：</strong>單親結構，案主獨自承擔經濟與照顧雙重責任，缺乏第二照顧者分擔；母女緊密關係既是支持也是壓力。</li>
+                <li><strong>社區系統：</strong>原本依賴的民宿工作因疫情消失，突顯單一工作脆弱性；尚未連結社會救助、就業服務、課後照顧補助等資源。</li>
+            </ul>
+
+            <h3>2. 社會心理取向 4R 預估</h3>
+            <ul>
+                <li><strong>角色 (Role)：</strong>家庭中是單親家長，獨自承擔經濟與照顧雙重角色；職場上原為清潔工，現為失業求職者。</li>
+                <li><strong>關係 (Relationship)：</strong>與女兒關係緊密（重要支柱）；與原生家庭或親屬關係案例未提及（支持薄弱）；與社福、就業體系尚未建立連結。</li>
+                <li><strong>反應 (Reaction)：</strong>長期憂鬱、無助，甚至出現消極念頭，但親職責任（捨不得孩子）使其持續支撐。</li>
+                <li><strong>資源 (Resource)：</strong>內在具大學肄業學歷與過去穩定工作經驗，責任感強；外部社會救助、就業服務、課後照顧補助、心理諮商等資源皆尚待連結。</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 四、介入計畫與生態圖變化 -->
+    <div class="section-title">四、處遇介入計畫</div>
+    <div class="card">
+        <button class="toggle-btn" onclick="toggleSection('sec-4')">顯示 / 隱藏 介入計畫與預期生態圖</button>
+        <div id="sec-4" class="hidden-content">
+            <p><strong>【短期目標】（立即性，2週內）</strong></p>
+            <ul>
+                <li>進行自殺風險評估與情緒支持，必要時轉介身心科或心理諮商專業。</li>
+                <li>協助申請紓困補助與急難救助金，優先緩解房租的燃眉之急。</li>
+                <li>連結社區與學校資源，減免下個月女兒課後照顧班的費用，減輕負擔。</li>
+            </ul>
+            <p><strong>【中長期目標】（1至6個月）</strong></p>
+            <ul>
+                <li>連結職訓局、就業服務站，協助案主參與職業訓練、培養新技能，提升就業競爭力。</li>
+                <li>評估案主是否有意願或資源，未來以在職進修方式完成大學學業。</li>
+                <li>連結單親家庭服務中心或同儕支持團體，建立常態性社會支持，減少社會孤立感。</li>
+                <li>定期追蹤個案情緒與經濟狀況，預防危機復發。</li>
+            </ul>
+
+            <div class="diagram-box">
+                <strong>【經介入計畫後，預期形成的健全生態圖】</strong><br><br>
+                <div class="diagram-node" style="border-color:#1a365d; background-color:#edf2f7;">張太太家庭 (案主與女兒緊密連結)</div><br>
+                ⬇️ 連通外部多個支持系統 ⬇️<br>
+                <div class="diagram-node new">社會救助：新增－急難救助金</div>
+                <div class="diagram-node new">課後照顧補助：新增－減輕費用</div>
+                <div class="diagram-node new">心理諮商：新增－情緒與自殺防治支持</div><br>
+                <div class="diagram-node new">就業服務站：新增－職訓培力與轉介</div>
+                <div class="diagram-node new">單親支持團體：新增－社會網絡連結</div>
+                <div class="diagram-node" style="text-decoration: line-through; color:#a0aec0; border-color:#cbd5e0;">民宿清潔工作 (因疫情失業中斷)</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function toggleSection(id) {
+    const element = document.getElementById(id);
+    if (element.style.display === 'block') {
+        element.style.display = 'none';
+    } else {
+        element.style.display = 'block';
+    }
+}
+</script>
+
+</body>
+</html>
